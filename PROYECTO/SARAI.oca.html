@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Oca (Oxalis tuberosa) – Página informativa + QR</title>
+  <meta name="description" content="Página informativa sobre la oca, un tubérculo andino, con datos nutricionales, beneficios, usos, consumo, cultivo y un generador de QR para acceso rápido." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a;
+      --card:#111827ee;
+      --muted:#94a3b8;
+      --accent:#22c55e;
+      --ring:#334155;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+    body{background:radial-gradient(1200px 600px at 80% -10%,#1e293b 0%,#0f172a 50%,#0b1220 100%);color:#e5e7eb}
+    header{padding:40px 20px 10px; text-align:center}
+    header h1{font-size:clamp(28px,4vw,44px);margin:0 0 12px;font-weight:800;letter-spacing:.2px}
+    header p{margin:0 auto;max-width:900px;color:var(--muted);font-size:clamp(14px,2.1vw,18px)}
+    .wrap{max-width:1100px;margin:24px auto;padding:0 20px;display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+    @media (max-width: 900px){.wrap{grid-template-columns:1fr;}}
+    .card{background:linear-gradient(180deg,#0b1220 0%, rgba(17,24,39,.85) 100%);border:1px solid var(--ring);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .card .inner{padding:22px}
+    .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #334155;border-radius:999px;padding:8px 12px;color:#cbd5e1;font-size:12px;letter-spacing:.4px;text-transform:uppercase}
+    .grid{display:grid;gap:14px}
+    .grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    @media (max-width:700px){.grid.cols-2{grid-template-columns:1fr}}
+    h2{font-size:clamp(18px,2.6vw,26px);margin:8px 0 8px}
+    h3{font-size:clamp(16px,2.2vw,20px);margin:6px 0 6px}
+    p{line-height:1.7;margin:8px 0}
+    ul{margin:6px 0 6px 20px; line-height:1.7}
+    .fact{border-left:3px solid var(--accent);padding-left:12px;color:#d1fae5}
+    .tag{display:inline-block;margin:4px 6px 0 0;padding:6px 10px;border:1px dashed #374151;border-radius:10px;color:#a5b4fc;font-size:12px}
+    .footer{max-width:1100px;margin:22px auto 40px;padding:0 20px;color:#9ca3af;font-size:13px}
+    .qr-card .inner{padding:0}
+    .qr-header{padding:18px 18px 10px}
+    .qr-body{padding:0 18px 18px}
+    .row{display:flex;gap:10px;align-items:center}
+    input[type="text"]{flex:1;background:#0b1220;border:1px solid var(--ring);color:#e5e7eb;padding:12px 14px;border-radius:12px;outline:none}
+    input[type="text"]:focus{border-color:#3b82f6;box-shadow:0 0 0 3px rgba(59,130,246,.25)}
+    button{background:var(--accent);color:#052e16;border:0;border-radius:12px;padding:12px 14px;font-weight:700;cursor:pointer}
+    button.secondary{background:#1f2937;color:#e5e7eb;border:1px solid var(--ring)}
+    .qr-box{display:grid;place-items:center;padding:18px}
+    canvas, svg{image-rendering:pixelated}
+    .small{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="pill">🥔 Tubérculo andino • Oca</span>
+    <h1>La Oca <span style="opacity:.8">(Oxalis tuberosa)</span></h1>
+    <p>Conoce el tubérculo andino que nutre a los Andes desde hace siglos: variedades, beneficios, valor nutricional, usos en cocina, consumo, cultivo y datos curiosos.</p>
+  </header>
+
+  <main class="wrap">
+    <!-- Columna 1: contenido -->
+    <article class="card">
+      <div class="inner">
+        <h2>¿Qué es la oca?</h2>
+        <p>La oca es un tubérculo originario de los Andes centrales, cultivado tradicionalmente en Perú y Bolivia. Se caracteriza por su sabor ligeramente ácido–dulce, colores vivos (amarillo, rojo, anaranjado, crema) y su resistencia al frío.</p>
+
+        <h3>Beneficios para la salud</h3>
+        <ul>
+          <li>💪 Aporta energía gracias a sus carbohidratos complejos.</li>
+          <li>🩸 Rica en antioxidantes y vitamina C, fortalece el sistema inmune.</li>
+          <li>🥦 Su fibra mejora la digestión y previene el estreñimiento.</li>
+          <li>❤️ Contribuye a la salud cardiovascular por su bajo contenido en grasas.</li>
+          <li>🍀 Contiene compuestos que ayudan a reducir la acidez estomacal.</li>
+        </ul>
+
+        <div class="grid cols-2">
+          <section>
+            <h3>Valor nutricional (aprox. /100 g)</h3>
+            <ul>
+              <li>Carbohidratos: 18–22 g</li>
+              <li>Fibra: 2–3 g</li>
+              <li>Proteína: 1–2 g</li>
+              <li>Vitamina C y antioxidantes naturales</li>
+              <li>Bajo aporte de grasas</li>
+            </ul>
+          </section>
+          <section>
+            <h3>¿Cómo consumir la oca?</h3>
+            <ul>
+              <li>🥘 Hervida o sancochada como acompañamiento.</li>
+              <li>🍯 “Soleada” al sol para potenciar su dulzor natural.</li>
+              <li>🍲 En sopas, guisos y ensaladas tibias.</li>
+              <li>🍬 En postres típicos como confitada o caramelizada.</li>
+              <li>🥔 Al horno o frita, similar a la papa.</li>
+            </ul>
+          </section>
+        </div>
+
+        <h3>Siembra y cultivo</h3>
+        <p>Se adapta bien entre ~3,000 y 4,200 m s. n. m., en suelos bien drenados. Se siembra a inicios de temporada húmeda y se cosecha después de 6–8 meses, dejando los tubérculos al sol (“soleo”) para mejorar el sabor.</p>
+        <p class="fact"><strong>Dato:</strong> la práctica del “soleo” al sol y al sereno ayuda a descomponer oxalatos y realza el dulzor característico de la oca madura.</p>
+
+        <div>
+          <span class="tag">Andes</span>
+          <span class="tag">Agrobiodiversidad</span>
+          <span class="tag">Nutrición</span>
+          <span class="tag">Gastronomía</span>
+          <span class="tag">Cultivo tradicional</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Columna 2: QR -->
+    <aside class="card qr-card" aria-labelledby="qr-title">
+      <div class="qr-header">
+        <h2 id="qr-title">Generador de QR para acceso rápido</h2>
+        <p class="small">Coloca la URL pública donde hospedarás esta página (por ejemplo, en GitHub Pages, Netlify o tu dominio). Luego genera y descarga el QR.</p>
+      </div>
+      <div class="qr-body">
+        <div class="row" style="margin-bottom:10px">
+          <input id="qr-url" type="text" placeholder="https://tu-dominio.com/oca" value="https://tu-dominio.com/oca" aria-label="URL para el QR"/>
+          <button id="gen">Generar QR</button>
+        </div>
+        <div class="row" style="justify-content:space-between; margin-bottom:10px">
+          <button id="copy" class="secondary">Copiar enlace</button>
+          <button id="download">Descargar QR (PNG)</button>
+        </div>
+        <div class="qr-box">
+          <div id="qrcode" aria-live="polite"></div>
+        </div>
+        <p class="small">Sugerencia: sube este mismo archivo <em>oca.html</em> a tu hosting y usa su URL aquí. El QR funcionará para que otros ingresen directo.</p>
+      </div>
+    </aside>
+  </main>
+
+  <div class="footer">
+    Hecho con ❤️ para difundir un tesoro de los Andes. Puedes personalizar colores, textos e imágenes a tu gusto.
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    (function(){
+      const urlInput = document.getElementById('qr-url');
+      const genBtn = document.getElementById('gen');
+      const copyBtn = document.getElementById('copy');
+      const dlBtn = document.getElementById('download');
+      const box = document.getElementById('qrcode');
+      let qr;
+      function makeQR(text){
+        if(!window.QRCode){ box.innerHTML = '<p>No se pudo cargar la librería de QR.</p>'; return; }
+        box.innerHTML = '';
+        qr = new QRCode(box, { text, width:220, height:220, correctLevel: QRCode.CorrectLevel.M });
+      }
+      function downloadPNG(){
+        if(!qr) return;
+        const canvas = box.querySelector('canvas');
+        const img = box.querySelector('img');
+        let dataURL = '';
+        if(canvas){ dataURL = canvas.toDataURL('image/png'); }
+        else if(img){
+          const c = document.createElement('canvas');
+          c.width = img.naturalWidth; c.height = img.naturalHeight;
+          const ctx = c.getContext('2d');
+          ctx.drawImage(img,0,0); dataURL = c.toDataURL('image/png');
+        }
+        if(!dataURL) return;
+        const a = document.createElement('a'); a.href=dataURL; a.download='qr-oca.png';
+        document.body.appendChild(a); a.click(); a.remove();
+      }
+      genBtn.addEventListener('click', () => { const val=urlInput.value.trim(); if(!val){alert('Ingresa una URL válida');return;} makeQR(val); });
+      copyBtn.addEventListener('click', async () => { try{ await navigator.clipboard.writeText(urlInput.value.trim()); copyBtn.textContent='¡Copiado!'; setTimeout(()=> copyBtn.textContent='Copiar enlace',1200);}catch(e){alert('No se pudo copiar.');} });
+      dlBtn.addEventListener('click', downloadPNG);
+      makeQR(urlInput.value.trim());
+    })();
+  </script>
+</body>
+</html>
